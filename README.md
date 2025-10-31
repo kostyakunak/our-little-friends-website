@@ -1,6 +1,6 @@
 # Our Little Friends - Pet Care Website
 
-**Live Demo:** [Coming soon]  
+**Live Demo:** [https://our-little-friends.netlify.app](https://our-little-friends.netlify.app)  
 
 *Website for pet care services featuring modern design and responsive layout*
 
